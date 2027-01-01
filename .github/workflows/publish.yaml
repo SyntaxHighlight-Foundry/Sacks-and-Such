@@ -79,16 +79,16 @@ jobs:
       - name: Validate CurseForge configuration
         env:
           CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
-          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
         run: |
           test -n "$CURSEFORGE_PROJECT_ID" || { echo "Missing repository variable CURSEFORGE_PROJECT_ID"; exit 1; }
-          test -n "$CURSEFORGE_API_KEY" || { echo "Missing repository secret CURSEFORGE_API_KEY"; exit 1; }
+          test -n "$CURSEFORGE_TOKEN" || { echo "Missing organization secret CURSEFORGE_TOKEN"; exit 1; }
 
       - name: Publish (CurseForge/GitHub)
         uses: Kira-NT/mc-publish@v3
         with:
           curseforge-id: ${{ vars.CURSEFORGE_PROJECT_ID }}
-          curseforge-token: ${{ secrets.CURSEFORGE_API_KEY }}
+          curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
 
           github-tag: ${{ github.ref_name }}
           github-draft: false
