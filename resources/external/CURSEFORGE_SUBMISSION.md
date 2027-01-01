@@ -22,8 +22,8 @@ the original project is available at:
 https://github.com/Traister101/Sacks-and-Such
 
 Source and issue tracker for this port:
-https://github.com/syntaxHighlight/Sacks-and-Such
-https://github.com/syntaxHighlight/Sacks-and-Such/issues
+https://github.com/SyntaxHighlight-Foundry/Sacks-and-Such
+https://github.com/SyntaxHighlight-Foundry/Sacks-and-Such/issues
 
 ## Project settings
 
